@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thundersite</title>
+    <link href="css/master.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+
+    <div id ="container">
+        <header>
+            <img id="banner" src="images/banner.png"/>
+        </header>
+        <nav>
+            <div class="navbuttons" id="navbar">
+                <a href="index.html" id="home">
+                    <img id="logo" src="images/logo.png" alt="Thunderknight Logo"/>
+                </a>
+                <a href="contact.html">Contact</a>
+                <a href="ongoing%20projects.html">Ongoing Projects</a>
+                <a href="https://www.youtube.com/@thunderknight1" target="_blank">Channel</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="javascript:void(0);" class="icon" onclick="navToggle()">
+                    <div id="burger">
+                        <div class="burgerpart"></div>
+                        <div class="burgerpart"></div>
+                        <div class="burgerpart"></div>
+                    </div>
+                </a>
+            </div>
+            <div id="navbase"></div>
+        </nav>
+        <script>
+            function navToggle() {
+              var x = document.getElementById("navbar");
+              if (x.className === "navbuttons") {
+                x.className += " responsive";
+              } else {
+                x.className = "navbuttons";
+              }
+            }
+        </script>
+
+        <div id="content">
+            <div class="spacer"></div>
+            <!--
+            <section>
+                <h1>(year) Demo Reel</h1>
+                <div class="spacer"></div>
+                <iframe src="embedded youtube link"></iframe>
+            </section>
+            -->
+            <div class="spacer"></div>
+            <section>
+                <h1>sample1</h1>
+                <div class="double">
+                    <img class="dbox" src="images/sample photo.png"/>
+                    <p class="dbox">
+                        Lorem ipsum dolor sit amet, illum definitiones no quo, maluisset concludaturque et eum, altera fabulas ut quo. Atqui causae gloriatur ius te, id agam omnis evertitur eum. Affert laboramus repudiandae nec et. Inciderint efficiantur his ad. Eum no molestiae voluptatibus.
+                    </p>
+                </div>
+            </section>
+            <div class="spacer"></div>
+            <section>
+                <h1>sample2</h1>
+                <div class="double">
+                    <p class="dbox">
+                        Lorem ipsum dolor sit amet, illum definitiones no quo, maluisset concludaturque et eum, altera fabulas ut quo. Atqui causae gloriatur ius te, id agam omnis evertitur eum. Affert laboramus repudiandae nec et. Inciderint efficiantur his ad. Eum no molestiae voluptatibus.
+                    </p>
+                    <img class="dbox" src="images/sample photo.png"/>
+                </div>
+            </section>
+            <div class="spacer"></div>
+            <div class="footbar"></div>
+        </div>
+
+    </div>
+</body>
+</html>

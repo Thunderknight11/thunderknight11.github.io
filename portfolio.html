@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thundersite</title>
+    <link href="css/master.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+
+    <div id ="container">
+        <header>
+            <img id="banner" src="images/banner.png"/>
+        </header>
+        <nav>
+            <div class="navbuttons" id="navbar">
+                <a href="index.html" id="home">
+                    <img id="logo" src="images/logo.png" alt="Thunderknight Logo"/>
+                </a>
+                <a href="contact.html">Contact</a>
+                <a href="ongoing%20projects.html">Ongoing Projects</a>
+                <a href="https://www.youtube.com/@thunderknight1" target="_blank">Channel</a>
+                <a href="portfolio.html" class="active">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="javascript:void(0);" class="icon" onclick="navToggle()">
+                    <div id="burger">
+                        <div class="burgerpart"></div>
+                        <div class="burgerpart"></div>
+                        <div class="burgerpart"></div>
+                    </div>
+                </a>
+            </div>
+            <div id="navbase"></div>
+        </nav>
+        <script>
+            function navToggle() {
+              var x = document.getElementById("navbar");
+              if (x.className === "navbuttons") {
+                x.className += " responsive";
+              } else {
+                x.className = "navbuttons";
+              }
+            }
+        </script>
+
+        <div id="content">
+            <div class="spacer"></div>
+            <section>
+                <h1>My Latest Work</h1>
+                <div class="spacer"></div>
+                <iframe src="https://www.youtube.com/embed/hbusI7NS08A"></iframe>
+            </section>
+            <div class="spacer"></div>
+            <section>
+                <h1>
+                    My Complete Portfolio
+                </h1>
+                <p>
+                    A complete overview of my creative journey from 2025 onward. this is meant to showcase my improvement over the years as well as my style and abilities.
+                </p>
+            </section>
+            <div class="spacer"></div>
+            <section class="portfoliocontainer">
+
+                <!-- these animated sliders were a pain to get working.
+                 I hope this makes up for the fact that I dont have a form in here as I
+                 have no idea how I would possibly include one in a portfolio website.-->
+
+
+                <a href="2026.html">
+                    <div class="slider1">
+
+                        <img src="images/sample photo.png">
+                        <img src="images/solar system.png">
+                        <img src="images/sample photo.png">
+                        <img src="images/sample photo.png">
+                        <img src="images/sample photo.png">
+
+                    </div>
+                    <div class="text"><div class="highlight">2026</div></div>
+                </a>
+
+
+                <a href="2025.html">
+                    <div class="slider2">
+                        <img src="images/wait.png">
+                        <img src="images/floursack.png">
+                        <img src="images/everyone.png">
+                        <img src="images/terminationblast.png">
+                        <img src="images/hailblade.png">
+                    </div>
+                    <div class="text"><div class="highlight">2025</div></div>
+                </a>
+
+
+                <!-- copy and paste me to add more sliders
+                <a href="(year).html">
+                    <div class="slider1">
+                        <img src="images/sample photo.png">
+                        <img src="images/sample photo.png">
+                        <img src="images/sample photo.png">
+                        <img src="images/sample photo.png">
+                        <img src="images/sample photo.png">
+                    </div>
+                    <div class="text"><div class="highlight">sample</div></div>
+                </a>
+
+
+                <a href="(year).html">
+                    <div class="slider2">
+                        <img src="images/sample photo.png">
+                        <img src="images/sample photo.png">
+                        <img src="images/sample photo.png">
+                        <img src="images/sample photo.png">
+                        <img src="images/sample photo.png">
+                    </div>
+                    <div class="text"><div class="highlight">sample</div></div>
+                </a>
+                -->
+            </section>
+            <div class="spacer"></div>
+            <div class="footbar"></div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thundersite</title>
+    <link href="css/master.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+
+    <div id ="container">
+        <header>
+            <img id="banner" src="images/banner.png"/>
+        </header>
+        <nav>
+            <div class="navbuttons" id="navbar">
+                <a href="index.html" id="home" class="active">
+                    <img id="logo" src="images/logo.png" alt="Thunderknight Logo"/>
+                </a>
+                <a href="contact.html">Contact</a>
+                <a href="ongoing%20projects.html">Ongoing Projects</a>
+                <a href="https://www.youtube.com/@thunderknight1" target="_blank">Channel</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="javascript:void(0);" class="icon" onclick="navToggle()">
+                    <div id="burger">
+                        <div class="burgerpart"></div>
+                        <div class="burgerpart"></div>
+                        <div class="burgerpart"></div>
+                    </div>
+                </a>
+            </div>
+            <div id="navbase"></div>
+        </nav>
+        <script>
+            function navToggle() {
+              var x = document.getElementById("navbar");
+              if (x.className === "navbuttons") {
+                x.className += " responsive";
+              } else {
+                x.className = "navbuttons";
+              }
+            }
+        </script>
+
+        <div id="content">
+            <div class="spacer"></div>
+            <section>
+                <iframe src="https://www.youtube.com/embed/hbusI7NS08A"></iframe>
+            </section>
+            <div class="spacer"></div>
+            <h1>My latest work</h1>
+            <div class="spacer"></div>
+            <section class="portfoliocontainer">
+                <a href="2025.html">
+                    <div class="slider1">
+                        <img src="images/wait.png">
+                        <img src="images/floursack.png">
+                        <img src="images/everyone.png">
+                        <img src="images/terminationblast.png">
+                        <img src="images/hailblade.png">
+                    </div>
+                    <div class="text"><div class="highlight">View 2025 Portfolio</div></div>
+                </a>
+            </section>
+            <div class="spacer"></div>
+            <div class="spacer"></div>
+            <h1>Check out some of my ongoing projects</h1>
+            <div class="spacer"></div>
+            <section class="portfoliocontainer">
+                <a href="ongoing%20projects.html">
+                    <div class="slider2">
+                        <img src="images/D&D bosses.png">
+                        <img src="images/project lucideus banner.png">
+                        <img src="images/drakatoa.png">
+                        <img src="images/cupid.png">
+                        <img src="images/self insert.png">
+                    </div>
+                    <div class="text"><div class="highlight">View ongoing projects</div></div>
+                </a>
+            </section>
+            <div class="spacer"></div>
+            <section>
+                <h1>Learn more about the man behind the helmet</h1>
+                <div class="double">
+                    <img class="dbox" id="gif" src="images/thunderknight gif.gif"/>
+                    <h1 class="dbox"><a href="about.html" class="button">About Me</a></h1>
+                </div>
+            </section>
+            <div class="spacer"></div>
+            <div class="footbar"></div>
+        </div>
+    </div>
+</body>
+</html>

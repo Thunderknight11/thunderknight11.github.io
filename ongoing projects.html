@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thundersite</title>
+    <link href="css/master.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+
+    <div id ="container">
+        <header>
+            <img id="banner" src="images/banner.png"/>
+        </header>
+        <nav>
+            <div class="navbuttons" id="navbar">
+                <a href="index.html" id="home">
+                    <img id="logo" src="images/logo.png" alt="Thunderknight Logo"/>
+                </a>
+                <a href="contact.html">Contact</a>
+                <a href="ongoing%20projects.html" class="active">Ongoing Projects</a>
+                <a href="https://www.youtube.com/@thunderknight1" target="_blank">Channel</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="javascript:void(0);" class="icon" onclick="navToggle()">
+                    <div id="burger">
+                        <div class="burgerpart"></div>
+                        <div class="burgerpart"></div>
+                        <div class="burgerpart"></div>
+                    </div>
+                </a>
+            </div>
+            <div id="navbase"></div>
+        </nav>
+        <script>
+            function navToggle() {
+              var x = document.getElementById("navbar");
+              if (x.className === "navbuttons") {
+                x.className += " responsive";
+              } else {
+                x.className = "navbuttons";
+              }
+            }
+        </script>
+
+        <div id="content">
+            <div class="spacer"></div>
+            <section>
+                <h1>My Ongoing Projects</h1>
+                <p>There are 2 projects that I am working on that are ongoing in some way. My original story and world: A Dream of Starfall, and my Minecraft mod series: Project Lucideus.</p>
+            </section>
+            <div class="spacer"></div>
+            <div class="spacer"></div>
+            <section>
+                <h1>A Dream of Starfall</h1>
+                <div class="double">
+                    <img class="dbox" src="images/drakatoa.png"/>
+                    <p class="dbox">
+                        The dragons of the world have gone mad. Once reclusive and neutral creatures, the elemental dragons
+                        that inhabit the land of Drakatoa have turned against the humans who used to coexist with them. A
+                        Dream of starfall is a story about a group of heroes who set out on a journey to save the world.
+                    </p>
+                </div>
+                <div class="spacer"></div>
+                <p><a href="a%20dream%20of%20starfall.html" class="button">A Dream of Starfall</a></p>
+            </section>
+            <div class="spacer"></div>
+            <section>
+                <h1>Project Lucideus</h1>
+                <div class="double">
+                    <p class="dbox">I have always loved modded Minecraft. It takes the most popular game in the world's core
+                        idea and truly exemplifies it. Minecraft is a game fundamentally tied to the ability to create whatever
+                        you want. Project Lucideus is my way of doing just that.
+
+                    </p>
+                    <img class="dbox" src="images/project lucideus banner.png"/>
+                </div>
+                <div class="spacer"></div>
+                <p><a href="Project%20Lucideus.html" class="button">Project Lucideus</a></p>
+            </section>
+            <div class="spacer"></div>
+            <div class="footbar"></div>
+        </div>
+    </div>
+</body>
+</html>

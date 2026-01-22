@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thundersite</title>
+    <link href="css/master.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+
+    <div id ="container">
+        <header>
+            <img id="banner" src="images/banner.png"/>
+        </header>
+        <nav>
+            <div class="navbuttons" id="navbar">
+                <a href="index.html" id="home">
+                    <img id="logo" src="images/logo.png" alt="Thunderknight Logo"/>
+                </a>
+                <a href="contact.html" class="active">Contact</a>
+                <a href="ongoing%20projects.html">Ongoing Projects</a>
+                <a href="https://www.youtube.com/@thunderknight1" target="_blank">Channel</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="javascript:void(0);" class="icon" onclick="navToggle()">
+                    <div id="burger">
+                        <div class="burgerpart"></div>
+                        <div class="burgerpart"></div>
+                        <div class="burgerpart"></div>
+                    </div>
+                </a>
+            </div>
+            <div id="navbase"></div>
+        </nav>
+        <script>
+            function navToggle() {
+              var x = document.getElementById("navbar");
+              if (x.className === "navbuttons") {
+                x.className += " responsive";
+              } else {
+                x.className = "navbuttons";
+              }
+            }
+        </script>
+
+        <div id="content">
+            <div class="spacer"></div>
+            <section>
+                <h1>How to contact Thunderknight</h1>
+                <div class="double">
+                    <p class="dbox">The easiest way to contact me directly is either through my email or Discord. I also have a LinkedIn account, but I do not check it nearly as often as my email or Discord.</p>
+                    <img class="dbox" id="gif" src="images/thunderknight gif.gif"/>
+                </div>
+                <div class="spacer"></div>
+                <h1>Email: ifree@purdue.edu</h1>
+                <h1>Discord: thunderknight1</h1>
+                <h1>linkedin: <a href="https://www.linkedin.com/in/isaac-free-872285396/" target="_blank">Isaac Free</a></h1>
+            </section>
+            <div class="spacer"></div>
+            <div class="footbar"></div>
+        </div>
+
+    </div>
+</body>
+</html>

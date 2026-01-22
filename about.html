@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thundersite</title>
+    <link href="css/master.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+
+    <div id ="container">
+        <header>
+            <img id="banner" src="images/banner.png"/>
+        </header>
+        <nav>
+            <div class="navbuttons" id="navbar">
+                <a href="index.html" id="home">
+                    <img id="logo" src="images/logo.png" alt="Thunderknight Logo"/>
+                </a>
+                <a href="contact.html">Contact</a>
+                <a href="ongoing%20projects.html">Ongoing Projects</a>
+                <a href="https://www.youtube.com/@thunderknight1" target="_blank">Channel</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html" class="active">About</a>
+                <a href="javascript:void(0);" class="icon" onclick="navToggle()">
+                    <div id="burger">
+                        <div class="burgerpart"></div>
+                        <div class="burgerpart"></div>
+                        <div class="burgerpart"></div>
+                    </div>
+                </a>
+            </div>
+            <div id="navbase"></div>
+        </nav>
+        <script>
+            function navToggle() {
+              var x = document.getElementById("navbar");
+              if (x.className === "navbuttons") {
+                x.className += " responsive";
+              } else {
+                x.className = "navbuttons";
+              }
+            }
+        </script>
+
+        <div id="content">
+            <div class="spacer"></div>
+            <section>
+                <img src="images/war.png"/>
+                <div class="spacer"></div>
+                <h1>Who am I Really?</h1>
+                <p>My real name is Isaac Free. I am an Animation and Visual Effects student
+                    studying at Purdue University. I intend to specialize in making flashy visuals for
+                    animated fight scenes. My entire life I have loved playing Rpg video games and watching films
+                    or shows with incredible stories at their core and then visually impressive art on top. If I
+                    were to make a list of all my favorite stories you would be scrolling for miles just trying to reach
+                    the bottom of this page. Animation is something I am incredibly passionate about and it shows
+                    in everything I make. When I am not animating I can be found enjoying art from others via games,
+                    anime, or movies, playing modded Minecraft with my friends, making my own Minecraft Mods, fighting
+                    people with foam swords, or DMing my own D&D campaign.
+                </p>
+                <div class="spacer"></div>
+                <h1><a href="contact.html" class="button">How to Contact Me</a></h1>
+            </section>
+            <div class="spacer"></div>
+            <div class="footbar"></div>
+        </div>
+
+    </div>
+</body>
+</html>
